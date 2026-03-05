@@ -132,7 +132,7 @@ if prompt := st.chat_input("请输入您的问题"):
         with st.spinner("正在思考..."):
             try:
                 response = Application.call(
-                    api_key=os.getenv("DASHSCOPE_API_KEY"),
+                    api_key= "sk-7b05a65d0ec844d2878a153e50c8d92c",
                     app_id='c661b192997d459c817e2d22d7992e50',
                     prompt=prompt
                 )
